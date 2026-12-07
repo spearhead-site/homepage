@@ -33,7 +33,22 @@ body = f'''<style>
 .lvb i:nth-child(1){{height:30%}}.lvb i:nth-child(2){{height:47%}}.lvb i:nth-child(3){{height:64%}}.lvb i:nth-child(4){{height:82%}}.lvb i:nth-child(5){{height:100%}}
 .lvb i.on{{background:var(--ch)}}
 @media(max-width:900px){{.lvl{{gap:6px;--s:.62}}.lvl p{{display:none}}.lvl b,.lvl li.hot b{{font-size:13px}}.lzone{{left:calc((100% - 24px)/5*3 + 18px - 6px);right:-6px}}.lzone span{{font-size:12px;left:8px}}.steps{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
-@media(max-width:560px){{.steps{{grid-template-columns:minmax(0,1fr)}}}}
+@media(max-width:560px){{
+ .steps{{grid-template-columns:minmax(0,1fr)}}
+ .lvw{{margin-top:40px}}
+ .lzone{{display:none}}
+ .lvl{{grid-template-columns:minmax(0,1fr);gap:0}}
+ .lvl li{{display:flex;flex-direction:column;padding:16px 16px 18px;border-bottom:1px solid var(--ln)}}
+ .lvl li i{{order:2;height:10px;width:calc(var(--h) / 270 * 100%);margin:10px 0 0;border-radius:3px}}
+ .lvl b,.lvl li.hot b{{order:1;font-size:16px}}
+ .lvl li.hot b{{font-size:17px}}
+ .lvl p{{order:3;display:block;min-height:0;margin-top:10px;font-size:14px}}
+ .lvl li.hot p{{font-size:14.5px}}
+ .lvl li.hot{{background:rgba(215,38,61,.06);border-bottom-color:rgba(215,38,61,.15)}}
+ .lvl li:nth-child(4){{border-top:3px solid var(--rd);margin-top:12px}}
+ .lvl li:nth-child(4)::before{{content:"생산성 변화가 큰 구간";order:0;font-size:14px;font-weight:700;color:var(--rd);margin-bottom:12px}}
+ .lvl li:nth-child(5){{border-bottom:0;border-radius:0 0 10px 10px}}
+}}
 </style>
 <section class="vh sub band">
  <img src="assets/img/analysis-l.jpg" alt="노트북과 업무 자료를 검토하는 장면">

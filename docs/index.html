@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스피어헤드 컨설팅 | SPEARHEAD</title>
+<meta name="description" content="초기·성장 기업 경영 컨설팅. IR 컨설팅, AX 컨설팅, 시장조사·사업성 검증.">
+<meta property="og:title" content="스피어헤드 컨설팅 | SPEARHEAD">
+<meta property="og:description" content="초기·성장 기업 경영 컨설팅. IR 컨설팅, AX 컨설팅, 시장조사·사업성 검증.">
+<meta name="theme-color" content="#2B2B2B">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="hd over" id="hd">
+ <div class="in">
+  <a class="lg" href="#top" aria-label="스피어헤드 컨설팅 홈"><svg viewBox="0 0 40 100" width="12" height="30" aria-hidden="true"><path d="M20 0 L20 24 L16.76 24 Z" fill="#D7263D"/><path d="M20 0 L23.24 24 L20 24 Z" fill="#9A1A2B"/><path class="s2" d="M20 30 L15.95 30 L10 74 L20 100 Z"/><path class="s3" d="M20 30 L24.05 30 L30 74 L20 100 Z"/></svg>SPEARHEAD</a>
+  <button class="mb" id="mb" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6h18M2 11h18M2 16h18"/></svg></button>
+  <nav class="nav" id="nav" aria-label="주 메뉴"><a href="#ir">IR 컨설팅</a><a href="#ax">AX 컨설팅</a><a href="#market">시장조사</a><a href="#team">수행 이력</a><a class="c" href="#contact">문의하기</a></nav>
+ </div>
+</header>
+<style>
+.hero{background:var(--ow);padding:clamp(56px,7vw,104px) 0 clamp(72px,8vw,112px)}
+.hero .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,4.4vw,60px);font-weight:700;line-height:1.22;letter-spacing:-0.04em}
+.hero h1 small{display:block;font-size:.5em;font-weight:600;color:var(--mg);letter-spacing:-0.02em;margin-bottom:14px}
+.hero .d{margin-top:28px;font-size:17.5px;line-height:1.8;color:#4A4A4A;max-width:480px}
+.hero .lk{display:inline-flex;margin-top:36px;height:52px;align-items:center;padding:0 26px;background:var(--ch);color:var(--w);border-radius:4px;font-weight:500;font-size:15.5px}
+.svtop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap}
+.svtop p{font-size:17px;color:var(--mg);max-width:520px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.svc a{border:1px solid var(--ln);border-radius:10px;overflow:hidden;background:var(--w);transition:box-shadow .25s}
+.svc a:hover{box-shadow:0 18px 40px -18px rgba(43,43,43,.3)}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.svc .t{padding:24px 26px 28px}
+.svc h3{font-size:21px;font-weight:700;letter-spacing:-0.02em}
+.svc p{margin-top:8px;font-size:15.5px;color:#4A4A4A}
+.svc .go{display:inline-block;margin-top:18px;font-size:14.5px;font-weight:600;border-bottom:1px solid currentColor}
+.exp2{margin-top:48px}
+.exp2 .eh,.exp2 .eg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(32px,5vw,80px)}
+.exp2 .eh{font-size:15px;font-weight:600;color:var(--mg);padding-bottom:12px}
+.exp2 .eg{border-top:1px solid #CFCBC4;padding:20px 0}
+.exp2 .eg:last-of-type{border-bottom:1px solid #CFCBC4}
+.exp2 .ec{font-size:18px;font-weight:700;letter-spacing:-0.02em}
+.exp2 li{font-size:16.5px;color:#3A3A3A;padding:4px 0 4px 16px;position:relative}
+.exp2 li::before{content:"";position:absolute;left:0;top:18px;width:6px;height:1px;background:var(--ch)}
+.exp2 .fn{margin-top:14px;font-size:13.5px;color:var(--mg)}
+@media(max-width:900px){.exp2 .eh{display:none}.exp2 .eg{grid-template-columns:minmax(0,1fr)}}
+.exp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(32px,5vw,80px);margin-top:48px}
+.exp h3{font-size:15px;font-weight:600;color:var(--mg);margin-bottom:12px}
+.exp ul li{font-size:17px;padding:14px 0;border-top:1px solid #D9D5CF}
+.exp ul li:last-child{border-bottom:1px solid #D9D5CF}
+.stg li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #D9D5CF}
+.stg li:last-child{border-bottom:1px solid #D9D5CF}
+.stg b{font-size:17px;font-weight:700}
+.stg p{font-size:16.5px;color:#3A3A3A}
+.exp .fn{margin-top:14px;font-size:13.5px;color:var(--mg)}
+@media(max-width:900px){.exp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.stg li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.people{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px;margin-top:48px}
+.person{background:var(--w);border:1px solid var(--ln);border-radius:10px;padding:clamp(28px,3vw,40px)}
+.person .pic{width:88px;height:88px;border-radius:50%;border:1px dashed #A8A39B;display:grid;place-items:center;font-size:12px;color:#8A857D}
+.person .r{margin-top:20px;font-size:14px;color:var(--mg)}
+.person .nm{margin-top:4px;font-size:22px;font-weight:700}
+.person .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:24px}
+.person h4{font-size:14px;font-weight:500;color:var(--mg);margin-bottom:6px}
+.person li{font-size:15.5px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.person li span{display:block;font-size:14px;color:var(--mg)}
+.person .fn{margin-top:14px;font-size:13px;color:var(--mg)}
+.ct{background:var(--ch);color:var(--w)}
+.ct .cl{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(32px,5vw,80px);border-top:1px solid #4A4A4A;padding-top:32px}
+.ct dt{font-size:14px;color:#A8A39B}
+.ct dd{margin-top:10px;font-size:clamp(18px,1.6vw,22px);font-weight:500;word-break:keep-all}
+.ct dd a{color:var(--w);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.ct dd a:hover{text-decoration-thickness:2px}
+.ct .tbd{border-color:#6B6B6B;color:#A8A39B;font-size:15px;font-weight:400}
+@media(max-width:980px){.hero .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.svc,.people,.person .cols,.ct .cl{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="vh" id="top" aria-label="첫 화면">
+ <img src="assets/img/hero.jpg" alt="">
+ <div class="wrap">
+  <h1>See What<br>Investors See</h1>
+  <p class="d">스피어헤드 컨설팅은 초기·성장 기업의 투자 유치 준비, AI 전환, 사업성 검증을 돕는 경영 컨설팅 회사입니다.</p>
+ </div>
+</section>
+
+<section class="sec" id="services">
+ <div class="wrap">
+  <h2 class="h2">서비스</h2>
+  <div class="pcards">
+   <a class="pcard" href="#ir"><img src="assets/img/present.jpg" alt=""><div class="t"><h3>IR 컨설팅</h3><p class="en">IR Consulting</p><p class="s">IR 분석 및 고도화, 피치덱 강화</p><span class="go">자세히 보기</span></div></a>
+   <a class="pcard" href="#ax"><img src="assets/img/analysis.jpg" alt=""><div class="t"><h3>AX 컨설팅</h3><p class="en">AI Transformation</p><p class="s">AI 활용 진단, 적용 설계, 조직 재설계</p><span class="go">자세히 보기</span></div></a>
+   <a class="pcard" href="#market"><img src="assets/img/meeting.jpg" alt=""><div class="t"><h3>시장조사·사업성 검증</h3><p class="en">Market Research</p><p class="s">시장 규모, 경쟁사, 고객 설문·인터뷰</p><span class="go">자세히 보기</span></div></a>
+  </div>
+ </div>
+</section>
+
+<div id="ir"><section class="vh sub band">
+ <img src="assets/img/present-l.jpg" alt="회의실에서 자료를 발표하는 장면">
+ <div class="wrap">
+   <h2 class="bt">IR 컨설팅</h2>
+   <p class="tg">강점은 있는데, 보이지 않습니다</p>
+   <p class="d">투자 심사 기준을 반영한 33개 항목으로 IR을 분석하고, 강점이 먼저 보이도록 IR과 피치덱 재구성.</p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <h2 class="h2">서비스 구성</h2>
+  <div class="cards">
+   <article class="box">
+    <h3>IR 분석 및 고도화</h3>
+    <dl><dt>구성</dt><dd>IR 자료 분석, 대표 면담, IR 리빌딩 또는 신규 제작</dd><dt>결과물</dt><dd>IR 분석표, 분석 리포트, 개선 IR</dd></dl>
+   </article>
+   <article class="box">
+    <h3>피치덱 강화</h3>
+    <dl><dt>구성</dt><dd>5·10·15분 발표별 장표 구성, 스크립트, 리허설 2회 이상</dd><dt>결과물</dt><dd>피치덱, 발표 스크립트, 평가표</dd></dl>
+   </article>
+  </div>
+
+  <div class="galh" style="margin-top:72px"><h3 class="h2" style="font-size:clamp(24px,2.4vw,30px)">결과물 예시</h3><span class="ex">예시 · 가상 기업 (주)스톡레일</span></div>
+  <div class="gal"><a class="gi" href="assets/rep/ir-02.jpg" data-lb="ir" data-cap="강점·약점 분석 리포트"><div class="im"><img src="assets/rep/ir-02-t.jpg" alt="강점·약점 분석 리포트 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>강점·약점 분석 리포트</b><span>IR 분석 결과 요약, 보완 과제</span></div></a><a class="gi" href="assets/rep/ir-03-before.jpg" data-lb="ir" data-cap="IR 리빌딩 · 개선 전"><div class="im"><img src="assets/rep/ir-03-before-t.jpg" alt="IR 리빌딩 · 개선 전 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>IR 리빌딩 · 개선 전</b><span>원본 장표</span></div></a><a class="gi" href="assets/rep/ir-03-after.jpg" data-lb="ir" data-cap="IR 리빌딩 · 개선 후"><div class="im"><img src="assets/rep/ir-03-after-t.jpg" alt="IR 리빌딩 · 개선 후 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>IR 리빌딩 · 개선 후</b><span>같은 장표 재구성</span></div></a><a class="gi" href="assets/rep/ir-04-script.jpg" data-lb="ir" data-cap="발표 스크립트"><div class="im"><img src="assets/rep/ir-04-script-t.jpg" alt="발표 스크립트 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>발표 스크립트</b><span>5분 피칭, 결론→근거→연결</span></div></a><a class="gi" href="assets/rep/ir-04-eval.jpg" data-lb="ir" data-cap="리허설 평가표"><div class="im"><img src="assets/rep/ir-04-eval-t.jpg" alt="리허설 평가표 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>리허설 평가표</b><span>8개 항목, 회차별 채점</span></div></a><a class="gi rp" href="assets/rep/rp-ir.jpg" data-lb="ir" data-cap="결과보고서"><div class="im"><img src="assets/rep/rp-ir-t.jpg" alt="결과보고서 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>결과보고서</b><span>IR 컨설팅 수행 결과</span></div></a></div>
+ </div>
+</section>
+
+<section class="sec ow">
+ <div class="wrap split">
+  <div>
+   <h2 class="h2">IR 분석</h2>
+   <p class="lead">투자자가 실제로 보는 8개 영역·33개 항목으로 IR 점검</p>
+   <ul class="ticks">
+    <li>개선 방향<span>점검 항목에 따른 약점 파악</span></li>
+    <li>심사 기준에 따른 보완 우선순위 정리<span>투자 단계별 우선 보완 과제 3가지 제시</span></li>
+    <li>심사 지적 사항 사전 점검<span>시장 과대 추정 · 근거 없는 성장 전망 · 수치 불일치</span></li>
+    <li>최종 리포트<span>대표 면담 후 IR 분석표 · 분석 리포트 제공</span></li>
+   </ul>
+  </div>
+  <a class="doc" href="assets/rep/ir-01.jpg" data-lb="ir" data-cap="IR 분석표"><img src="assets/rep/ir-01.jpg" alt="IR 분석표 예시"><span class="zoom">크게 보기</span></a>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <h2 class="h2">분석 기준</h2>
+  <div style="margin-top:40px">
+   <figure class="shot" aria-label="IR 분석 기준 8개 영역">
+   <div class="bar"><b>IR 분석 기준</b><span>8개 영역 · 33개 항목</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+   <table>
+    <thead><tr><th>분석 영역</th><th class="hide-s">주요 점검 항목</th><th class="n">항목</th></tr></thead>
+    <tbody><tr><td>팀</td><td class="hide-s">핵심 인력 경력·성과, 역할 공백, 실행 이력, 외부 협력</td><td class="n">4</td></tr><tr><td>문제·고객</td><td class="hide-s">타깃 고객 정의, 문제 정량 근거, 니즈 검증, 기존 대안 한계</td><td class="n">4</td></tr><tr><td>시장</td><td class="hide-s">바텀업 산정, 출처·연도, Why now, 초기 진입 시장</td><td class="n">4</td></tr><tr><td>제품·차별성</td><td class="hide-s">구현 단계, 정량 차별점, IP·인증, 진입장벽</td><td class="n">4</td></tr><tr><td>경쟁</td><td class="hide-s">경쟁사·대체재 구도, 비교 객관성, 대기업 진입 대응</td><td class="n">3</td></tr><tr><td>BM·트랙션</td><td class="hide-s">과금·가격, 반복 매출·채널, 지표 추이, 유닛 이코노믹스</td><td class="n">4</td></tr><tr><td>재무·투자계획</td><td class="hide-s">매출 산식, 자금 사용처, 마일스톤 연계, 지분·투자 이력</td><td class="n">4</td></tr><tr><td>전달력</td><td class="hide-s">요약 장표, 장표당 메시지, 순서, 수치 일관성, 출처, 가독성</td><td class="n">6</td></tr></tbody>
+   </table>
+   <p class="cap">판정: 강점 · 보완 · 미흡 / 투자 단계별 영역 비중 차등 적용</p>
+  </figure>
+  </div>
+ </div>
+</section>
+</div><div id="ax"><style>
+.lvw{position:relative;margin-top:96px}
+.lvl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end;position:relative;z-index:1}
+.lvl li i{display:block;border-radius:6px;margin-bottom:18px;height:calc(var(--h)*var(--s,1)*1px)}
+.lvl .h0{background:#E3E0DB}.lvl .h1{background:#D6D2CB}.lvl .h2{background:#B4AFA7}.lvl .h3{background:#4A4A4A}.lvl .h4{background:var(--ch)}
+.lvl b{font-size:16px;font-weight:600;display:block;color:#6B6B6B}
+.lvl p{font-size:14.5px;color:#8A857D;margin-top:6px;min-height:3.4em}
+.lvl li.hot b{font-size:20px;font-weight:800;color:var(--ch)}
+.lvl li.hot p{color:#2B2B2B;font-size:15.5px}
+.lzone{position:absolute;z-index:0;top:-60px;bottom:-16px;right:-14px;left:calc((100% - 48px)/5*3 + 36px - 14px);border-top:3px solid var(--rd);background:rgba(215,38,61,.06);border-radius:0 0 10px 10px}
+.lzone span{position:absolute;top:14px;left:14px;font-size:15px;font-weight:700;color:var(--rd)}
+.lvl-note{margin-top:44px;font-size:15px;color:var(--mg)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.steps li{padding-top:20px;border-top:2px solid var(--ch)}
+.steps .n{font-size:14px;font-weight:600;color:var(--mg)}
+.steps h3{font-size:19px;font-weight:700;margin-top:10px}
+.steps p{font-size:15.5px;color:#4A4A4A;margin-top:8px}
+.lv{display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--ln)}
+.lv span{font-size:12.5px;color:var(--mg)}
+.lv b{font-size:18px;font-weight:700}
+.lvb{display:flex;gap:4px;align-items:flex-end;height:28px}
+.lvb i{width:14px;background:#E3E0DB;border-radius:2px}
+.lvb i:nth-child(1){height:30%}.lvb i:nth-child(2){height:47%}.lvb i:nth-child(3){height:64%}.lvb i:nth-child(4){height:82%}.lvb i:nth-child(5){height:100%}
+.lvb i.on{background:var(--ch)}
+@media(max-width:900px){.lvl{gap:6px;--s:.62}.lvl p{display:none}.lvl b,.lvl li.hot b{font-size:13px}.lzone{left:calc((100% - 24px)/5*3 + 18px - 6px);right:-6px}.lzone span{font-size:12px;left:8px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="vh sub band">
+ <img src="assets/img/analysis-l.jpg" alt="노트북과 업무 자료를 검토하는 장면">
+ <div class="wrap">
+   <h2 class="bt">AX 컨설팅</h2>
+   <p class="tg">AI 전환과 조직 재설계</p>
+   <p class="d">현재 기업의 AI 활용 수준을 정밀하게 진단하고, 적용 업무와 조직 구성을 설계합니다.</p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap split">
+  <div>
+   <h2 class="h2">AI 활용 진단</h2>
+   <p class="lead">7개 영역 판정, 우선 적용 업무 선정</p>
+   <ul class="ticks">
+    <li>경영진 인터뷰 1시간</li>
+    <li>직원 설문 15분 내외</li>
+    <li>부서별 업무 목록 수집</li>
+    <li>결과물<span>현재 단계·영역별 판정, 우선 적용 업무 5개, 3~6개월 로드맵</span></li>
+   </ul>
+  </div>
+  <a class="doc" href="assets/rep/ax-01.jpg" data-lb="ax" data-cap="AI 활용 진단 결과"><img src="assets/rep/ax-01.jpg" alt="AI 활용 진단 결과 예시"><span class="zoom">크게 보기</span></a>
+ </div>
+</section>
+
+<section class="sec ow">
+ <div class="wrap">
+  <h2 class="h2">AI 활용 단계</h2>
+  <div class="lvw">
+   <div class="lzone" aria-hidden="true"><span>생산성 변화가 큰 구간</span></div>
+   <ol class="lvl"><li class=""><i class="h0" style="--h:18"></i><b>0단계 미사용</b><p>회사 차원 사용 없음. 일부 개인만 사용하거나 사용 금지</p></li><li class=""><i class="h1" style="--h:38"></i><b>1단계 개인 활용</b><p>직원 각자 채팅으로 사용, 사람마다 편차 큼</p></li><li class=""><i class="h2" style="--h:72"></i><b>2단계 업무 표준화</b><p>반복 업무별 지침·양식·자료를 팀 공통으로 사용</p></li><li class="hot"><i class="h3" style="--h:150"></i><b>3단계 시스템 연결</b><p>메일, 드라이브, CRM, 회계 자료를 AI와 연결</p></li><li class="hot"><i class="h4" style="--h:270"></i><b>4단계 자동 실행</b><p>사람은 지시와 검토, AI가 여러 단계 수행</p></li></ol>
+  </div>
+  
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <h2 class="h2">진행 순서</h2>
+  <ol class="steps">
+   <li><p class="n">01</p><h3>AI 활용 진단</h3><p>현재 단계·영역별 판정, 우선 적용 업무 5개, 3~6개월 로드맵</p></li>
+   <li><p class="n">02</p><h3>AI 적용 설계</h3><p>AI 적용 맵, 업무 표준(지침·양식) 세트</p></li>
+   <li><p class="n">03</p><h3>조직·인력 재설계</h3><p>조직·인력 구성안, 전환 로드맵</p></li>
+   <li><p class="n">04</p><h3>실행 지원</h3><p>사내 AI 운영 가이드, 효과 측정표</p></li>
+  </ol>
+  <div class="cards">
+   <article class="box"><h3>스타트업</h3><p class="ds">채용 전, AI 기반 소규모 조직 설계</p></article>
+   <article class="box"><h3>중소기업</h3><p class="ds">기존 업무 전환·직무 재설계</p></article>
+  </div>
+  <div class="galh" style="margin-top:72px"><h3 class="h2" style="font-size:clamp(24px,2.4vw,30px)">결과물 예시</h3><span class="ex">예시 · 가상 기업 (주)스톡레일</span></div>
+  <div class="gal"><a class="gi" href="assets/rep/ax-02.jpg" data-lb="ax" data-cap="AI 적용 맵"><div class="im"><img src="assets/rep/ax-02-t.jpg" alt="AI 적용 맵 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>AI 적용 맵</b><span>반복 업무 대체·보조 구분</span></div></a><a class="gi" href="assets/rep/ax-03.jpg" data-lb="ax" data-cap="6개월 전환 로드맵"><div class="im"><img src="assets/rep/ax-03-t.jpg" alt="6개월 전환 로드맵 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>6개월 전환 로드맵</b><span>표준화 → 연결 → 자동 실행</span></div></a><a class="gi rp" href="assets/rep/rp-ax.jpg" data-lb="ax" data-cap="결과보고서"><div class="im"><img src="assets/rep/rp-ax-t.jpg" alt="결과보고서 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>결과보고서</b><span>AX 컨설팅 수행 결과</span></div></a></div>
+ </div>
+</section>
+</div><div id="market"><section class="vh sub band">
+ <img src="assets/img/meeting-l.jpg" alt="회의 테이블에서 메모하는 장면">
+ <div class="wrap">
+   <h2 class="bt">시장조사 &amp;<br>사업성 검증</h2>
+   <p class="d">시장 규모, 경쟁사, 고객 설문·인터뷰로 사업성을 검증합니다.</p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap split">
+  <div>
+   <h2 class="h2">사업성 검증 리포트</h2>
+   <ul class="ticks">
+    <li>시장 규모<span>TAM·SAM·SOM 바텀업 산정, 출처·연도 표기</span></li>
+    <li>경쟁사 분석<span>가격·기능·채널 기준 비교</span></li>
+    <li>고객 설문·인터뷰<span>설문 설계와 응답 분석, 잠재 고객 1:1 인터뷰</span></li>
+    <li>결과물<span>검증 리포트, 발표용 슬라이드</span></li>
+   </ul>
+  </div>
+  <a class="doc" href="assets/rep/mk-01.jpg" data-lb="mk" data-cap="검증 리포트 요약"><img src="assets/rep/mk-01.jpg" alt="검증 리포트 요약 예시"><span class="zoom">크게 보기</span></a>
+ </div>
+</section>
+
+<section class="sec ow">
+ <div class="wrap">
+  <div class="galh" style="margin-top:0"><h3 class="h2" style="font-size:clamp(24px,2.4vw,30px)">결과물 예시</h3><span class="ex">예시 · 가상 기업 (주)스톡레일</span></div>
+  <div class="gal"><a class="gi" href="assets/rep/mk-02.jpg" data-lb="mk" data-cap="고객 설문·인터뷰 분석"><div class="im"><img src="assets/rep/mk-02-t.jpg" alt="고객 설문·인터뷰 분석 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>고객 설문·인터뷰 분석</b><span>응답 분포, 핵심 니즈</span></div></a><a class="gi" href="assets/rep/mk-03.jpg" data-lb="mk" data-cap="경쟁사 비교"><div class="im"><img src="assets/rep/mk-03-t.jpg" alt="경쟁사 비교 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>경쟁사 비교</b><span>가격·기능·채널</span></div></a><a class="gi rp" href="assets/rep/rp-mk.jpg" data-lb="mk" data-cap="결과보고서"><div class="im"><img src="assets/rep/rp-mk-t.jpg" alt="결과보고서 예시" loading="lazy"><span class="zoom">크게 보기</span></div><div class="cp"><b>결과보고서</b><span>시장조사·사업성 검증 수행 결과</span></div></a></div>
+ </div>
+</section>
+</div>
+<section class="sec ow" id="team">
+ <div class="wrap">
+  <h2 class="h2">주요 수행 이력</h2>
+  <div class="exp2">
+   <div class="eh"><span>수행 기관</span><span>주요 수행</span></div>
+   <div class="eg">
+    <p class="ec">경영컨설팅사</p>
+    <ul>
+     <li>엔젤·시드~시리즈 B·C 단계 IR 자료 다수 검토</li>
+     <li>시리즈A 기업 IR 덱 전체 리디자인, 이후 50억 원 유치(2023년 하반기)</li>
+     <li>프리IPO 기업 경영 컨설팅, 이후 상장</li>
+    </ul>
+   </div>
+   <div class="eg">
+    <p class="ec">대전 소재 액셀러레이터(AC)</p>
+    <ul>
+     <li>액셀러레이팅 사업 운영</li>
+     <li>보육기업 선발</li>
+    </ul>
+   </div>
+   <p class="fn">수행 기업명은 비밀유지 원칙에 따라 비공개</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec ct" id="contact">
+ <div class="wrap">
+  <h2 class="h2">문의</h2>
+  <dl class="cl">
+   <div><dt>이메일</dt><dd><span class="tbd">미정</span></dd></div>
+   <div><dt>전화</dt><dd><span class="tbd">미정</span></dd></div>
+   <div><dt>주소</dt><dd><span class="tbd">2027년 1월 이전 후</span></dd></div>
+  </dl>
+ </div>
+</section>
+<footer class="fo">
+ <div class="wrap">
+  <div>
+   <b>SPEARHEAD</b>
+   <p>스피어헤드 컨설팅, 대표 <span class="tbd">미정</span>, 사업자등록번호 <span class="tbd">등록 후</span><br>주소 <span class="tbd">2027년 1월 이전 후</span>, 이메일 <span class="tbd">도메인 확정 후</span></p>
+  </div>
+  <div class="sns">
+   <div class="sl2"><a href="#blog-url" target="_blank" rel="noopener" aria-label="스피어헤드 네이버 블로그"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#03C75A"/><path d="M5 4.5h2.6l3 4.6V4.5H13v9h-2.6l-3-4.6v4.6H5z" fill="#fff"/></svg>네이버 블로그</a><a href="#youtube-url" target="_blank" rel="noopener" aria-label="스피어헤드 유튜브"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="3.5" fill="#FF0000"/><path d="M8 4l5 3-5 3z" fill="#fff"/></svg>유튜브</a></div>
+   <p>© 2026 SPEARHEAD Consulting</p>
+  </div>
+ </div>
+</footer>
+<script>
+{
+ const hd=document.getElementById('hd'),mb=document.getElementById('mb');
+ const onS=()=>hd.classList.toggle('on',scrollY>40);onS();addEventListener('scroll',onS,{passive:true});
+ mb.addEventListener('click',()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+ document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+}
+</script>
+<dialog class="lb" id="lb" aria-label="결과물 크게 보기">
+ <div class="in">
+  <div class="top"><span id="lbc"></span><div class="nav2"><button type="button" id="lbp" aria-label="이전">이전</button><button type="button" id="lbn" aria-label="다음">다음</button><button type="button" id="lbx" aria-label="닫기">닫기</button></div></div>
+  <div class="stage"><img id="lbi" alt=""></div>
+ </div>
+</dialog>
+<script>
+{
+ const d=document.getElementById('lb'),img=document.getElementById('lbi'),cap=document.getElementById('lbc');
+ let list=[],k=0;
+ const show=()=>{const a=list[k];img.src=a.getAttribute('href');img.alt=a.dataset.cap+' 예시';cap.textContent=a.dataset.cap+'  ('+(k+1)+'/'+list.length+')';d.querySelector('.stage').scrollTop=0};
+ document.querySelectorAll('[data-lb]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();list=[...document.querySelectorAll('[data-lb="'+a.dataset.lb+'"]')];k=list.indexOf(a);show();
+  if(d.showModal)d.showModal();else window.open(a.href,'_blank');
+ }));
+ document.getElementById('lbx').addEventListener('click',()=>d.close());
+ document.getElementById('lbp').addEventListener('click',()=>{k=(k-1+list.length)%list.length;show()});
+ document.getElementById('lbn').addEventListener('click',()=>{k=(k+1)%list.length;show()});
+ d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){k=(k-1+list.length)%list.length;show()}if(e.key==='ArrowRight'){k=(k+1)%list.length;show()}});
+ d.addEventListener('click',e=>{if(e.target.classList.contains('stage'))d.close()});
+}
+</script>
+</body>
+</html>

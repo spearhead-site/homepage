@@ -60,7 +60,8 @@ body = '''<style>
 </style>
 
 <section class="vh" id="top" aria-label="첫 화면">
- <img src="assets/img/hero.jpg" alt="">
+ <video class="hv" src="assets/video/hero.mp4" poster="assets/img/hero-v.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+ <script>(function(){var v=document.querySelector('.hv'),c=navigator.connection;if(matchMedia('(prefers-reduced-motion: reduce)').matches||(c&&c.saveData)){v.removeAttribute('autoplay');v.preload='none';v.pause();}})();</script>
  <div class="wrap">
   <h1>See What<br>Investors See</h1>
   <p class="d">스피어헤드 컨설팅은 초기·성장 기업의 투자 유치 준비, AI 전환, 사업성 검증을 돕는 경영 컨설팅 회사입니다.</p>

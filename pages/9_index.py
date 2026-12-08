@@ -60,7 +60,7 @@ body = '''<style>
 </style>
 
 <section class="vh" id="top" aria-label="첫 화면">
- <video class="hv" src="assets/video/hero.mp4" poster="assets/img/hero-v.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+ <video class="hv" src="assets/video/hero2.mp4" poster="assets/img/hero2-v.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
  <script>(function(){var v=document.querySelector('.hv'),c=navigator.connection;if(matchMedia('(prefers-reduced-motion: reduce)').matches||(c&&c.saveData)){v.removeAttribute('autoplay');v.preload='none';v.pause();}})();</script>
  <div class="wrap">
   <h1>See What<br>Investors See</h1>

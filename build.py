@@ -47,7 +47,7 @@ CTA = '''<section class="cta">
 '''
 
 # 블로그·유튜브 주소: 확정되면 아래 두 값만 바꾸면 됨
-BLOG = '#blog-url'
+BLOG = 'https://blog.naver.com/spearhead_c'
 YOUTUBE = '#youtube-url'
 
 FOOT = '''<footer class="fo">

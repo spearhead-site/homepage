@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spearhead.ai.kr/sitemap.xml

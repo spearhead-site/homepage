@@ -7,6 +7,8 @@ LOGO = ('<svg viewBox="0 0 40 100" width="12" height="30" aria-hidden="true">'
         '<path d="M20 0 L20 24 L16.76 24 Z" fill="#D7263D"/><path d="M20 0 L23.24 24 L20 24 Z" fill="#9A1A2B"/>'
         '<path class="s2" d="M20 30 L15.95 30 L10 74 L20 100 Z"/><path class="s3" d="M20 30 L24.05 30 L30 74 L20 100 Z"/></svg>')
 
+SITE = 'https://spearhead.ai.kr'
+
 NAV = [("#ir", "IR 컨설팅"), ("#ax", "AX 컨설팅"), ("#market", "시장조사"), ("#team", "수행 이력")]
 
 
@@ -20,6 +22,10 @@ def head(title, desc):
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{SITE}/">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="{SITE}/">
 <meta name="theme-color" content="#2B2B2B">
 <link rel="stylesheet" href="assets/site.css">
 '''
@@ -87,3 +93,13 @@ print('built', sorted(p.name for p in OUT.glob('*.html')))
 # GitHub Pages: custom domain + skip Jekyll processing
 (OUT / 'CNAME').write_text('spearhead.ai.kr\n', encoding='utf-8')
 (OUT / '.nojekyll').write_text('', encoding='utf-8')
+
+# 검색엔진용: robots.txt, sitemap.xml (페이지 추가 시 PAGES에 주소 추가)
+import datetime
+PAGES = [SITE + '/']
+today = datetime.date.today().isoformat()
+(OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+(OUT / 'sitemap.xml').write_text(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in PAGES)
+    + '</urlset>\n', encoding='utf-8')

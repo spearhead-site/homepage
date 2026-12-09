@@ -7,6 +7,7 @@
   - `index.html` — build.py로 생성되는 파일. 직접 고치지 않음
   - `assets/` — 글꼴, 사진, 결과물 예시 이미지, site.css
   - `CNAME` — 연결 도메인 (spearhead.ai.kr)
+  - `robots.txt`, `sitemap.xml` — 검색엔진용. build.py가 생성 (페이지가 늘면 build.py의 PAGES에 주소 추가)
 - `build.py`, `pages/` — index.html을 만드는 원본
   - `pages/2_ir.py` IR 컨설팅 / `3_ax.py` AX 컨설팅 / `4_market.py` 시장조사 / `9_index.py` 첫 화면·수행 이력·문의
   - 문의 이메일·전화: `pages/9_index.py` 맨 위 EMAIL, PHONE

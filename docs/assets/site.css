@@ -114,6 +114,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}a{colo
 .vh .crumb a:hover{color:var(--w)}
 .vh .more{display:inline-flex;align-items:center;margin-top:44px;height:52px;padding:0 28px;border:1px solid rgba(255,255,255,.65);font-size:15px;font-weight:500;transition:background .2s,color .2s}
 .vh .more:hover{background:var(--w);color:var(--ch)}
+#top.vh{min-height:100vh;min-height:100svh}
 .vh.sub{min-height:min(76svh,680px)}
 .vh.sub h1{font-size:clamp(40px,5.2vw,72px)}
 

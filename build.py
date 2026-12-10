@@ -60,7 +60,7 @@ FOOT = '''<footer class="fo">
  <div class="wrap">
   <div>
    <b>SPEARHEAD</b>
-   <p>스피어헤드 컨설팅, 대표 <span class="tbd">미정</span>, 사업자등록번호 <span class="tbd">등록 후</span><br>주소 <span class="tbd">2027년 1월 이전 후</span>, 이메일 <span class="tbd">도메인 확정 후</span></p>
+   <p>스피어헤드 컨설팅, 대표 <span class="tbd">미정</span>, 사업자등록번호 <span class="tbd">등록 후</span><br>주소 <span class="tbd">2027년 1월 이전 후</span>, 이메일 <a href="mailto:ygjung@spearhead.ai.kr">ygjung@spearhead.ai.kr</a></p>
   </div>
   <div class="sns">
    <div class="sl2"><a href="{BLOG}" target="_blank" rel="noopener" aria-label="스피어헤드 네이버 블로그"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#03C75A"/><path d="M5 4.5h2.6l3 4.6V4.5H13v9h-2.6l-3-4.6v4.6H5z" fill="#fff"/></svg>네이버 블로그</a><a href="{YOUTUBE}" target="_blank" rel="noopener" aria-label="스피어헤드 유튜브"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="3.5" fill="#FF0000"/><path d="M8 4l5 3-5 3z" fill="#fff"/></svg>유튜브</a></div>

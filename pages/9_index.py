@@ -1,5 +1,4 @@
-EMAIL = ''   # 예: contact@spearhead.ai.kr
-PHONE = ''   # 예: 010-0000-0000
+EMAIL = 'ygjung@spearhead.ai.kr'
 body = '''<style>
 .hero{background:var(--ow);padding:clamp(56px,7vw,104px) 0 clamp(72px,8vw,112px)}
 .hero .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,72px);align-items:center}
@@ -49,7 +48,7 @@ body = '''<style>
 .person li span{display:block;font-size:14px;color:var(--mg)}
 .person .fn{margin-top:14px;font-size:13px;color:var(--mg)}
 .ct{background:var(--ch);color:var(--w)}
-.ct .cl{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(32px,5vw,80px);border-top:1px solid #4A4A4A;padding-top:32px}
+.ct .cl{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,80px);border-top:1px solid #4A4A4A;padding-top:32px}
 .ct dt{font-size:14px;color:#A8A39B}
 .ct dd{margin-top:10px;font-size:clamp(18px,1.6vw,22px);font-weight:500;word-break:keep-all}
 .ct dd a{color:var(--w);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
@@ -110,7 +109,6 @@ body = '''<style>
   <h2 class="h2">문의</h2>
   <dl class="cl">
    <div><dt>이메일</dt><dd>''' + (f'<a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else '<span class="tbd">미정</span>') + '''</dd></div>
-   <div><dt>전화</dt><dd>''' + (f'<a href="tel:{PHONE.replace("-","")}">{PHONE}</a>' if PHONE else '<span class="tbd">미정</span>') + '''</dd></div>
    <div><dt>주소</dt><dd><span class="tbd">2027년 1월 이전 후</span></dd></div>
   </dl>
  </div>

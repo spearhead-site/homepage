@@ -71,7 +71,10 @@
 .person li span{display:block;font-size:14px;color:var(--mg)}
 .person .fn{margin-top:14px;font-size:13px;color:var(--mg)}
 .ct{background:var(--ch);color:var(--w)}
-.ct .cl{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,80px);border-top:1px solid #4A4A4A;padding-top:32px}
+.kk{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;gap:8px;height:52px;padding:0 20px 0 16px;border-radius:26px;background:#FEE500;color:#191919;font-size:15px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.kk:hover{background:#F5DC00}
+@media(max-width:560px){.kk{right:16px;bottom:16px;height:48px;padding:0 16px 0 13px;font-size:14px}}
+.ct .cl{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(32px,5vw,80px);border-top:1px solid #4A4A4A;padding-top:32px}
 .ct dt{font-size:14px;color:#A8A39B}
 .ct dd{margin-top:10px;font-size:clamp(18px,1.6vw,22px);font-weight:500;word-break:keep-all}
 .ct dd a{color:var(--w);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
@@ -310,11 +313,13 @@
  </div>
 </section>
 
+<a class="kk" href="https://pf.kakao.com/_sYBxmX/chat" target="_blank" rel="noopener" aria-label="카카오톡 1:1 채팅 문의"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z" fill="#191919"/></svg>카카오톡 문의</a>
 <section class="sec ct" id="contact">
  <div class="wrap">
   <h2 class="h2">문의</h2>
   <dl class="cl">
    <div><dt>이메일</dt><dd><a href="mailto:ygjung@spearhead.ai.kr">ygjung@spearhead.ai.kr</a></dd></div>
+   <div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_sYBxmX/chat" target="_blank" rel="noopener">1:1 채팅 문의</a></dd></div>
    <div><dt>주소</dt><dd>대전광역시 서구 둔지로 60, 4층 455호</dd></div>
   </dl>
  </div>

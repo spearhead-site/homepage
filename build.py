@@ -25,6 +25,11 @@ def head(title, desc):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}/">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{SITE}/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="스피어헤드 컨설팅 SPEARHEAD">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{SITE}/">
 <meta name="theme-color" content="#2B2B2B">
 <link rel="stylesheet" href="assets/site.css">

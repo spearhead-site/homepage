@@ -1,15 +1,49 @@
-body = '''<section class="vh sub band">
+MVPCSS = "<style>.mvp{max-width:860px}</style>"
+body = MVPCSS + '''<section class="vh sub band">
  <img src="assets/img/meeting-l.jpg" alt="회의 테이블에서 메모하는 장면">
  <div class="wrap">
    <h2 class="bt">시장조사 &amp;<br>사업성 검증</h2>
-   <p class="d">시장 규모, 경쟁사, 고객 설문·인터뷰로 사업성을 검증합니다.</p>
+   <p class="d">창업 전 고객·시장 검증, 기업 사업성 검증</p>
  </div>
 </section>
 
 <section class="sec">
+ <div class="wrap">
+  <h2 class="h2">서비스 구성</h2>
+  <div class="cards">
+   <article class="box">
+    <h3>예비창업자 · MVP 전 시장 검증</h3>
+    <dl><dt>구성</dt><dd>문제·고객 정의, 잠재 고객 인터뷰, 경쟁·대체재 조사, 구매 의향·가격 설문, MVP 범위 정리</dd><dt>결과물</dt><dd>시장 검증 리포트, MVP 기능 우선순위</dd></dl>
+   </article>
+   <article class="box">
+    <h3>기업 · 사업성 검증</h3>
+    <dl><dt>구성</dt><dd>시장 규모 바텀업 산정, 경쟁사 분석, 고객 설문·인터뷰</dd><dt>결과물</dt><dd>검증 리포트, 발표용 슬라이드</dd></dl>
+   </article>
+  </div>
+ </div>
+</section>
+<section class="sec ow">
+ <div class="wrap">
+  <div class="mvp">
+   <h2 class="h2">MVP 전 시장 검증</h2>
+   <p class="lead">예비창업자 대상, 제품 제작 전 고객·시장 확인</p>
+   <ul class="ticks">
+    <li>문제 검증<span>고객이 실제로 겪는 문제 · 현재 해결 방식 · 비용 지불 여부 확인</span></li>
+    <li>첫 고객 정의<span>처음 공략할 고객군 선정 · 고객군 규모 추정</span></li>
+    <li>잠재 고객 인터뷰<span>1:1 인터뷰 · 반복해서 나오는 문제와 요구 정리</span></li>
+    <li>경쟁·대체재 조사<span>같은 문제를 푸는 서비스·대체 수단 · 가격·기능 비교</span></li>
+    <li>구매 의향·가격 확인<span>설문으로 구매 의향 · 적정 가격대 확인</span></li>
+    <li>MVP 범위 정리<span>첫 버전에 넣을 기능 · 뒤로 미룰 기능 구분</span></li>
+    <li>결과물<span>시장 검증 리포트 · MVP 기능 우선순위 · 지원사업 사업계획서의 문제 인식·시장 근거 자료</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+<section class="sec">
  <div class="wrap split">
   <div>
    <h2 class="h2">사업성 검증 리포트</h2>
+   <p class="lead">기업 대상</p>
    <ul class="ticks">
     <li>시장 규모<span>TAM·SAM·SOM 바텀업 산정, 출처·연도 표기</span></li>
     <li>경쟁사 분석<span>가격·기능·채널 기준 비교</span></li>

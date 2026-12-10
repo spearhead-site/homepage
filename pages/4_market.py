@@ -1,5 +1,4 @@
-MVPCSS = "<style>.mvp{max-width:860px}</style>"
-body = MVPCSS + '''<section class="vh sub band">
+body = '''<section class="vh sub band">
  <img src="assets/img/meeting-l.jpg" alt="회의 테이블에서 메모하는 장면">
  <div class="wrap">
    <h2 class="bt">시장조사 &amp;<br>사업성 검증</h2>
@@ -23,8 +22,8 @@ body = MVPCSS + '''<section class="vh sub band">
  </div>
 </section>
 <section class="sec ow">
- <div class="wrap">
-  <div class="mvp">
+ <div class="wrap split">
+  <div>
    <h2 class="h2">MVP 전 시장 검증</h2>
    <p class="lead">예비창업자 대상, 제품 제작 전 고객·시장 확인</p>
    <ul class="ticks">
@@ -37,6 +36,7 @@ body = MVPCSS + '''<section class="vh sub band">
     <li>결과물<span>시장 검증 리포트 · MVP 기능 우선순위 · 지원사업 사업계획서의 문제 인식·시장 근거 자료</span></li>
    </ul>
   </div>
+  ''' + doc('mk','mk-p1','시장 검증 리포트 요약') + '''
  </div>
 </section>
 <section class="sec">
@@ -56,7 +56,7 @@ body = MVPCSS + '''<section class="vh sub band">
 </section>
 
 <section class="sec ow">
- <div class="wrap">''' + gal('mk', [('mk-02','고객 설문·인터뷰 분석','응답 분포, 핵심 니즈'),('mk-03','경쟁사 비교','가격·기능·채널'),('rp-mk','결과보고서','시장조사·사업성 검증 수행 결과')]).replace('margin-top:72px','margin-top:0') + '''
+ <div class="wrap">''' + gal('mk', [('mk-p2','잠재 고객 조사 정리','반복된 문제, 경쟁·대체재 비교'),('mk-p3','MVP 기능 우선순위','첫 버전 기능, 근거'),('mk-02','고객 설문·인터뷰 분석','응답 분포, 핵심 니즈'),('mk-03','경쟁사 비교','가격·기능·채널'),('rp-mk','결과보고서','시장조사·사업성 검증 수행 결과')]).replace('margin-top:72px','margin-top:0') + '''
  </div>
 </section>
 '''

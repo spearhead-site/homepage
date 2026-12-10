@@ -109,7 +109,7 @@ body = '''<style>
   <h2 class="h2">문의</h2>
   <dl class="cl">
    <div><dt>이메일</dt><dd>''' + (f'<a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else '<span class="tbd">미정</span>') + '''</dd></div>
-   <div><dt>주소</dt><dd><span class="tbd">2027년 1월 이전 후</span></dd></div>
+   <div><dt>주소</dt><dd>대전광역시 서구 둔지로 60, 4층 455호</dd></div>
   </dl>
  </div>
 </section>

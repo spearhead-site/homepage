@@ -114,7 +114,7 @@ body = '''<style>
   <dl class="cl">
    <div><dt>이메일</dt><dd>''' + (f'<a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else '<span class="tbd">미정</span>') + '''</dd></div>
    <div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_sYBxmX/chat" target="_blank" rel="noopener">1:1 채팅 문의</a></dd></div>
-   <div><dt>주소</dt><dd>대전광역시 서구 둔지로 60, 4층 455호</dd></div>
+   <div><dt>주소</dt><dd>대전광역시 서구 둔지로 60, 4층 455호(둔산동)</dd></div>
   </dl>
  </div>
 </section>

@@ -189,7 +189,6 @@ body = css + f'''<header class="hd mh" id="hd">
    <span class="ar" aria-hidden="true">→</span>
    <article class="st"><div class="no">STEP 3{ICON['report']}</div><h3>결과보고</h3><p>리포트 · 발표 슬라이드 · 결과 설명 미팅</p></article>
   </div>
-  <p class="note">고객 준비물은 아이템 한 줄 · 상담 1회. 설계 · 패널 집행 · 분석 전부 스피어헤드</p>
  </div>
 </section>
 

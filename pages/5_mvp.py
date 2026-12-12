@@ -180,7 +180,7 @@ body = css + f'''<header class="hd mh" id="hd">
 
 <section class="sec ow">
  <div class="wrap">
-  <h2 class="h2">진행 3단계</h2>
+  <h2 class="h2">진행 단계</h2>
   <div class="steps3">
    <article class="st key"><div class="no">STEP 1{ICON['plan']}</div><h3>조사 설계</h3><p>검증 가설 · 조사 대상 · 문항 · 성공 기준 전부 설계 (1:1 상담)</p></article>
    <span class="ar" aria-hidden="true">→</span>
@@ -194,7 +194,7 @@ body = css + f'''<header class="hd mh" id="hd">
 
 <section class="sec">
  <div class="wrap">
-  <h2 class="h2">받는 결과물</h2>
+  <h2 class="h2">결과물</h2>
   <div class="rsg">{res_html}</div>
   <p class="exn">가상 아이템 기준 예시</p>
   <button type="button" class="tg" id="tg" aria-expanded="false" aria-controls="prc">구성 · 비용 보기 <span class="cv">▾</span></button>

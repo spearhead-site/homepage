@@ -171,7 +171,7 @@ body = css + f'''<header class="hd mh" id="hd">
  <div class="wrap">
   <h2 class="h2">이런 분께</h2>
   <ul class="chk">
-   <li>{CHECK}<div><h3>아이템 수요 미확인</h3><ul><li>실제로 필요로 하는 사람이 있는지 응답으로 확인</li><li>성공 기준 충족 여부 판단</li></ul></div></li>
+   <li>{CHECK}<div><h3>아이템 수요 미확인</h3><ul><li>설문으로 실제 수요 확인</li><li>성공 기준 충족 여부 판단</li></ul></div></li>
    <li>{CHECK}<div><h3>판매 가격 근거 없음</h3><ul><li>지불 의향과 적정 가격대 확인</li><li>응답 데이터 기반 가격 결정</li></ul></div></li>
    <li>{CHECK}<div><h3>첫 고객 · MVP 범위 미정</h3><ul><li>첫 구매 고객층 특정</li><li>필수 기능과 덜어낼 기능 구분</li></ul></div></li>
   </ul>

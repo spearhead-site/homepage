@@ -34,7 +34,7 @@ results = [
  (['mvp-3', 'mvp-7'], '설문 결과 요약', '문항별 응답 분포 · 교차분석'),
  (['mvp-4', 'mvp-8'], '다음 단계 진단', '추진 · 조건부 보류 · 보류'),
 ]
-res_html = ''.join('<div class="rs">' + ''.join(f'<a class="im" href="assets/rep/{k}.jpg" data-lb="mvp" data-cap="{t}"><img src="assets/rep/{k}-t.jpg" alt="{t} 예시 {i+1}" loading="lazy"><span class="zoom">크게 보기</span></a>' for i, k in enumerate(ks)) + f'<b>{t}</b><span>{s}</span></div>' for ks, t, s in results)
+res_html = ''.join(f'<div class="rs"><div class="rh"><b>{t}</b><span>{s}</span></div>' + ''.join(f'<a class="im" href="assets/rep/{k}.jpg" data-lb="mvp" data-cap="{t}"><img src="assets/rep/{k}-t.jpg" alt="{t} 예시 {i+1}" loading="lazy"><span class="zoom">크게 보기</span></a>' for i, k in enumerate(ks)) + '</div>' for ks, t, s in results)
 
 pdf_link = f'<a href="{PDF_URL}" target="_blank" rel="noopener">상세 안내 PDF</a> · ' if PDF_URL else ''
 
@@ -76,15 +76,16 @@ css = '''<style>
 .ar{align-self:center;color:#B4B0AA;font-size:22px}
 .note{margin-top:22px;font-size:15.5px;color:#4A4A4A;padding:16px 20px;background:var(--ow);border-radius:6px}
 .mv .sec.ow .note{background:#fff}
-.rsg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
-.rs{display:block;position:relative}
+.rsg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px}
+.rs{display:block;position:relative;background:var(--ow);border-radius:10px;padding:18px 16px 16px;border-top:3px solid var(--ch)}
+.rh{margin-bottom:14px}
 .rs .im{display:block;position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--ln);background:#F0EEEA}
 .rs .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .rs .zoom{position:absolute;right:10px;bottom:10px;font-size:12.5px;font-weight:600;background:var(--ch);color:#fff;padding:6px 10px;border-radius:4px;opacity:0;transition:opacity .2s}
 .rs .im+.im{margin-top:10px}
 .rs .im:hover .zoom,.rs .im:focus-visible .zoom{opacity:1}
-.rs b{display:block;margin-top:14px;font-size:17px}
-.rs>span{display:block;font-size:14px;color:var(--mg)}
+.rs .rh b{display:block;font-size:17.5px}
+.rs .rh span{display:block;margin-top:2px;font-size:14px;color:var(--mg)}
 .exn{margin-top:18px;font-size:13.5px;color:var(--mg)}
 .tg{margin-top:40px;background:none;border:0;border-bottom:1.5px solid var(--ch);padding:4px 2px;font-size:16.5px;font-weight:600;color:var(--ch);cursor:pointer;font-family:inherit}
 .tg .cv{display:inline-block;transition:transform .2s;margin-left:4px}

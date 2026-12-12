@@ -58,15 +58,16 @@
 .ar{align-self:center;color:#B4B0AA;font-size:22px}
 .note{margin-top:22px;font-size:15.5px;color:#4A4A4A;padding:16px 20px;background:var(--ow);border-radius:6px}
 .mv .sec.ow .note{background:#fff}
-.rsg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
-.rs{display:block;position:relative}
+.rsg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px}
+.rs{display:block;position:relative;background:var(--ow);border-radius:10px;padding:18px 16px 16px;border-top:3px solid var(--ch)}
+.rh{margin-bottom:14px}
 .rs .im{display:block;position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--ln);background:#F0EEEA}
 .rs .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .rs .zoom{position:absolute;right:10px;bottom:10px;font-size:12.5px;font-weight:600;background:var(--ch);color:#fff;padding:6px 10px;border-radius:4px;opacity:0;transition:opacity .2s}
 .rs .im+.im{margin-top:10px}
 .rs .im:hover .zoom,.rs .im:focus-visible .zoom{opacity:1}
-.rs b{display:block;margin-top:14px;font-size:17px}
-.rs>span{display:block;font-size:14px;color:var(--mg)}
+.rs .rh b{display:block;font-size:17.5px}
+.rs .rh span{display:block;margin-top:2px;font-size:14px;color:var(--mg)}
 .exn{margin-top:18px;font-size:13.5px;color:var(--mg)}
 .tg{margin-top:40px;background:none;border:0;border-bottom:1.5px solid var(--ch);padding:4px 2px;font-size:16.5px;font-weight:600;color:var(--ch);cursor:pointer;font-family:inherit}
 .tg .cv{display:inline-block;transition:transform .2s;margin-left:4px}
@@ -176,7 +177,7 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-r
 <section class="sec">
  <div class="wrap">
   <h2 class="h2">결과물</h2>
-  <div class="rsg"><div class="rs"><a class="im" href="assets/rep/mvp-1.jpg" data-lb="mvp" data-cap="시장검증 리포트"><img src="assets/rep/mvp-1-t.jpg" alt="시장검증 리포트 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-5.jpg" data-lb="mvp" data-cap="시장검증 리포트"><img src="assets/rep/mvp-5-t.jpg" alt="시장검증 리포트 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a><b>시장검증 리포트</b><span>10~20p</span></div><div class="rs"><a class="im" href="assets/rep/mvp-2.jpg" data-lb="mvp" data-cap="발표용 슬라이드"><img src="assets/rep/mvp-2-t.jpg" alt="발표용 슬라이드 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-6.jpg" data-lb="mvp" data-cap="발표용 슬라이드"><img src="assets/rep/mvp-6-t.jpg" alt="발표용 슬라이드 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a><b>발표용 슬라이드</b><span>3~7장 · 발표자료에 바로 삽입</span></div><div class="rs"><a class="im" href="assets/rep/mvp-3.jpg" data-lb="mvp" data-cap="설문 결과 요약"><img src="assets/rep/mvp-3-t.jpg" alt="설문 결과 요약 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-7.jpg" data-lb="mvp" data-cap="설문 결과 요약"><img src="assets/rep/mvp-7-t.jpg" alt="설문 결과 요약 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a><b>설문 결과 요약</b><span>문항별 응답 분포 · 교차분석</span></div><div class="rs"><a class="im" href="assets/rep/mvp-4.jpg" data-lb="mvp" data-cap="다음 단계 진단"><img src="assets/rep/mvp-4-t.jpg" alt="다음 단계 진단 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-8.jpg" data-lb="mvp" data-cap="다음 단계 진단"><img src="assets/rep/mvp-8-t.jpg" alt="다음 단계 진단 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a><b>다음 단계 진단</b><span>추진 · 조건부 보류 · 보류</span></div></div>
+  <div class="rsg"><div class="rs"><div class="rh"><b>시장검증 리포트</b><span>10~20p</span></div><a class="im" href="assets/rep/mvp-1.jpg" data-lb="mvp" data-cap="시장검증 리포트"><img src="assets/rep/mvp-1-t.jpg" alt="시장검증 리포트 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-5.jpg" data-lb="mvp" data-cap="시장검증 리포트"><img src="assets/rep/mvp-5-t.jpg" alt="시장검증 리포트 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a></div><div class="rs"><div class="rh"><b>발표용 슬라이드</b><span>3~7장 · 발표자료에 바로 삽입</span></div><a class="im" href="assets/rep/mvp-2.jpg" data-lb="mvp" data-cap="발표용 슬라이드"><img src="assets/rep/mvp-2-t.jpg" alt="발표용 슬라이드 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-6.jpg" data-lb="mvp" data-cap="발표용 슬라이드"><img src="assets/rep/mvp-6-t.jpg" alt="발표용 슬라이드 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a></div><div class="rs"><div class="rh"><b>설문 결과 요약</b><span>문항별 응답 분포 · 교차분석</span></div><a class="im" href="assets/rep/mvp-3.jpg" data-lb="mvp" data-cap="설문 결과 요약"><img src="assets/rep/mvp-3-t.jpg" alt="설문 결과 요약 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-7.jpg" data-lb="mvp" data-cap="설문 결과 요약"><img src="assets/rep/mvp-7-t.jpg" alt="설문 결과 요약 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a></div><div class="rs"><div class="rh"><b>다음 단계 진단</b><span>추진 · 조건부 보류 · 보류</span></div><a class="im" href="assets/rep/mvp-4.jpg" data-lb="mvp" data-cap="다음 단계 진단"><img src="assets/rep/mvp-4-t.jpg" alt="다음 단계 진단 예시 1" loading="lazy"><span class="zoom">크게 보기</span></a><a class="im" href="assets/rep/mvp-8.jpg" data-lb="mvp" data-cap="다음 단계 진단"><img src="assets/rep/mvp-8-t.jpg" alt="다음 단계 진단 예시 2" loading="lazy"><span class="zoom">크게 보기</span></a></div></div>
   <p class="exn">가상 아이템 기준 예시</p>
   <button type="button" class="tg" id="tg" aria-expanded="false" aria-controls="prc">구성 · 비용 보기 <span class="cv">▾</span></button>
   <div class="prc" id="prc" hidden>

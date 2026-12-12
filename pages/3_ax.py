@@ -1,3 +1,14 @@
+ax_areas = [
+    ('경영진 방향', 'AI 도입 목표 · 예산 · 책임자 지정'),
+    ('사용 현황', '사용 도구 · 사용자 비율 · 유료 계정 · 사용 빈도'),
+    ('업무 적합도', '부서별 반복 · 문서 · 분석 업무 비중'),
+    ('자료 · 시스템', '자료 저장 위치 · 디지털화 수준'),
+    ('보안 · 규정', '사내 AI 사용 규정 · 민감 정보 기준 · 규제 업종 여부'),
+    ('인력 역량', '직원 간 활용 편차 · 교육 이력 · 내부 주도 인력'),
+    ('성과 측정', '업무 시간 · 처리량 측정 지표'),
+]
+ax_rows = ''.join(f'<tr><td style="white-space:nowrap">{a}</td><td>{d}</td></tr>' for a, d in ax_areas)
+
 stages = [
     ('0', '미사용', '회사 차원 사용 없음. 일부 개인만 사용하거나 사용 금지'),
     ('1', '개인 활용', '직원 각자 채팅으로 사용, 사람마다 편차 큼'),
@@ -72,6 +83,16 @@ body = f'''<style>
    </ul>
   </div>
   {doc('ax','ax-01','AI 활용 진단 결과')}
+ </div>
+ <div class="wrap" style="margin-top:56px">
+  <figure class="shot" aria-label="AI 활용 진단 기준 7개 영역">
+   <div class="bar"><b>AI 활용 진단 기준</b><span>7개 영역</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+   <table>
+    <thead><tr><th>진단 영역</th><th>주요 점검 항목</th></tr></thead>
+    <tbody>{ax_rows}</tbody>
+   </table>
+   <p class="cap">진단: 강점 · 보완 · 미흡 / 현재 활용 단계(0~4단계) 산정</p>
+  </figure>
  </div>
 </section>
 

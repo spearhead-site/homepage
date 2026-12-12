@@ -32,7 +32,6 @@ body = f'''<section class="vh sub band">
     <dl><dt>구성</dt><dd>5·10·15분 발표별 장표 구성, 스크립트, 리허설 2회 이상</dd><dt>결과물</dt><dd>피치덱, 발표 스크립트, 평가표</dd></dl>
    </article>
   </div>
-{gal('ir', [('ir-02','강점·약점 분석 리포트','IR 분석 결과 요약, 보완 과제'),('ir-03-after','IR 리빌딩','장표 재구성 예시'),('ir-04-script','발표 스크립트','5분 피칭, 결론→근거→연결'),('ir-04-eval','리허설 평가표','8개 항목, 회차별 채점'),('rp-ir','결과보고서','IR 컨설팅 수행 결과')])}
  </div>
 </section>
 
@@ -65,6 +64,10 @@ body = f'''<section class="vh sub band">
    <p class="cap">판정: 강점 · 보완 · 미흡 / 투자 단계별 영역 비중 차등 적용</p>
   </figure>
   </div>
+ </div>
+</section>
+<section class="sec ow">
+ <div class="wrap">{gal('ir', [('ir-02','강점·약점 분석 리포트','IR 분석 결과 요약, 보완 과제'),('ir-03-after','IR 리빌딩','장표 재구성 예시'),('ir-04-script','발표 스크립트','5분 피칭, 결론→근거→연결'),('ir-04-eval','리허설 평가표','8개 항목, 회차별 채점'),('rp-ir','결과보고서','IR 컨설팅 수행 결과')]).replace('style="margin-top:72px"', '', 1).replace('<h3 class="h2" style="font-size:clamp(24px,2.4vw,30px)">', '<h2 class="h2">', 1).replace('</h3>', '</h2>', 1)}
  </div>
 </section>
 '''

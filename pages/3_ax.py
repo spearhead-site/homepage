@@ -116,10 +116,11 @@ body = f'''<style>
    <li><p class="n">03</p><h3>조직·인력 재설계</h3><p>조직·인력 구성안, 전환 로드맵</p></li>
    <li><p class="n">04</p><h3>실행 지원</h3><p>사내 AI 운영 가이드, 효과 측정표</p></li>
   </ol>
-  <div class="cards">
-   <article class="box"><h3>스타트업</h3><p class="ds">채용 전, AI 기반 소규모 조직 설계</p></article>
-   <article class="box"><h3>중소기업</h3><p class="ds">기존 업무 전환·직무 재설계</p></article>
-  </div>{gal('ax', [('ax-02','AI 적용 맵','반복 업무 대체·보조 구분'),('ax-03','6개월 전환 로드맵','표준화 → 연결 → 자동 실행'),('rp-ax','결과보고서','AX 컨설팅 수행 결과')])}
+ </div>
+</section>
+
+<section class="sec ow">
+ <div class="wrap">{gal('ax', [('ax-02','AI 적용 맵','반복 업무 대체·보조 구분'),('ax-03','6개월 전환 로드맵','표준화 → 연결 → 자동 실행'),('rp-ax','결과보고서','AX 컨설팅 수행 결과')]).replace('style="margin-top:72px"', '', 1)}
  </div>
 </section>
 '''

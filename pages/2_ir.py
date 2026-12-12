@@ -67,7 +67,7 @@ body = f'''<section class="vh sub band">
  </div>
 </section>
 <section class="sec ow">
- <div class="wrap">{gal('ir', [('ir-02','강점·약점 분석 리포트','IR 분석 결과 요약, 보완 과제'),('ir-03-after','IR 리빌딩','장표 재구성 예시'),('ir-04-script','발표 스크립트','5분 피칭, 결론→근거→연결'),('ir-04-eval','리허설 평가표','8개 항목, 회차별 채점'),('rp-ir','결과보고서','IR 컨설팅 수행 결과')]).replace('style="margin-top:72px"', '', 1).replace('<h3 class="h2" style="font-size:clamp(24px,2.4vw,30px)">', '<h2 class="h2">', 1).replace('</h3>', '</h2>', 1)}
+ <div class="wrap">{gal('ir', [('ir-02','강점·약점 분석 리포트','IR 분석 결과 요약, 보완 과제'),('ir-03-after','IR 리빌딩','장표 재구성 예시'),('ir-04-script','발표 스크립트','5분 피칭, 결론→근거→연결'),('ir-04-eval','리허설 평가표','8개 항목, 회차별 채점'),('rp-ir','결과보고서','IR 컨설팅 수행 결과')]).replace('style="margin-top:72px"', '', 1)}
  </div>
 </section>
 '''

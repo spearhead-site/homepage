@@ -14,18 +14,18 @@ ICON = {
 CHECK = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2B2B2B"/><path d="M5.8 10.2l2.8 2.8 5.6-5.8" fill="none" stroke="#fff" stroke-width="1.8"/></svg>'
 
 plans = [
- ('라이트', False, ['100명 · 9문항', '공개자료 시장 규모 · 경쟁사 5개', '응답 분포 · 성공 기준 충족 여부', '결과 설명 화상 미팅 30분', '요약 리포트 + 슬라이드 3장', '약 7영업일', '49만 원']),
- ('스탠다드', True, ['200명 · 19문항 · 가격 민감도 · 교차분석', '+ 대체재 비교 · 경쟁 서비스 공개 리뷰 분석', '+ 교차분석 · 가격 민감도(PSM) · 주관식 불만 유형화', '결과 설명 미팅 · 수정 1회', '리포트 15p + 슬라이드 5장', '약 10영업일', '99만 원']),
- ('프리미엄', False, ['300명 · 19문항 · 타깃 조건 지정 · 교차분석', '+ 대체재 · 리뷰 분석 · 2차 보정 설문 100명', '+ 세그먼트별 첫 고객 정의 · 컨셉 A/B 비교', '결과 설명 미팅 · 수정 2회 · 30일 후속 질의', '리포트 20p + 슬라이드 7장', '약 15영업일', '190만 원']),
+ ('라이트', False, ['100명 · 9문항', '공개자료 시장 규모 · 경쟁사 5개', '응답 분포 · 성공 기준 충족 여부', '요약 리포트 + 슬라이드 3장', '결과 설명 화상 미팅 30분', '약 7영업일', '49만 원']),
+ ('스탠다드', True, ['200명 · 19문항', '라이트 전체 + 대체재 비교 · 경쟁 서비스 리뷰 분석', '라이트 전체 + 교차분석 · 가격 민감도(PSM) · 주관식 불만 유형화', '리포트 15p + 슬라이드 5장', '결과 설명 미팅 · 수정 1회', '약 10영업일', '99만 원']),
+ ('프리미엄', False, ['300명 · 19문항 · 타깃 조건 지정 + 2차 보정 설문 100명', '스탠다드와 동일', '스탠다드 전체 + 세그먼트별 첫 고객 정의 · 컨셉 A/B 비교', '리포트 20p + 슬라이드 7장', '결과 설명 미팅 · 수정 2회 · 30일 후속 질의', '약 15영업일', '190만 원']),
 ]
-rowlabels = ['설문', '조사', '분석', '추가 제공', '결과물', '기간', '가격 (VAT 포함)']
+rowlabels = ['설문', '조사', '분석', '결과물', '지원', '기간', '가격 (VAT 포함)']
 plan_html = ''
 for name, rec, vals in plans:
     rows = ''.join(f'<div class="r{" pr" if lab.startswith("가격") else ""}"><dt>{lab}</dt><dd>{v}</dd></div>' for lab, v in zip(rowlabels, vals))
     plan_html += f'''<article class="pl{" rec" if rec else ""}">
    <div class="ph2"><h3>{name}</h3>{'<span class="tag">추천</span>' if rec else ''}</div>
    <dl>{rows}</dl>
-   <button type="button" class="pick" data-plan="{name}">이 구성으로 상담 신청</button>
+   <a class="pick" href="{KAKAO}" target="_blank" rel="noopener">이 구성으로 상담</a>
   </article>'''
 
 results = [
@@ -96,12 +96,21 @@ css = '''<style>
 .pl .r{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--ln);font-size:14.5px;line-height:1.55}
 .pl dt{color:var(--mg)}
 .pl .pr dd{font-size:20px;font-weight:700}
-.pick{margin-top:16px;height:46px;border-radius:4px;border:1.5px solid var(--ch);background:#fff;font-weight:600;font-size:15px;cursor:pointer;font-family:inherit;color:var(--ch)}
+.pick{margin-top:16px;height:46px;display:flex;align-items:center;justify-content:center;border-radius:4px;border:1.5px solid var(--ch);background:#fff;font-weight:600;font-size:15px;cursor:pointer;font-family:inherit;color:var(--ch)}
 .pl.rec .pick,.pick:hover{background:var(--ch);color:#fff}
 .sm{margin-top:18px;font-size:13.5px;color:var(--mg);line-height:1.8}
 .ap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
 .ap .side{font-size:15.5px;color:#4A4A4A;margin-top:18px;line-height:1.9}
 .ap .side a{text-decoration:underline;text-underline-offset:4px}
+
+.apb{background:#fff;border:1px solid var(--ln);border-radius:10px;padding:clamp(24px,3vw,36px)}
+.flow{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:10px;counter-reset:f;list-style:none}
+.flow li{counter-increment:f;padding:16px 16px 18px;background:var(--ow);border-radius:6px;font-size:15px;font-weight:600;line-height:1.5}
+.flow li::before{content:"0" counter(f);display:block;font-size:12.5px;color:var(--rd);font-weight:700;margin-bottom:6px;letter-spacing:.04em}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}.flow li{display:flex;gap:12px;align-items:baseline;padding:12px 14px}.flow li::before{margin:0}}
+.act2{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
+.act2 .em{font-size:15.5px;text-decoration:underline;text-underline-offset:4px}
+.apb .side{margin-top:20px;font-size:14.5px;color:var(--mg)}
 form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:clamp(24px,3vw,36px)}
 .f label{display:grid;gap:8px;font-size:15px;font-weight:600}
 .f label em{font-style:normal;font-weight:400;color:var(--mg);font-size:13.5px;margin-left:6px}
@@ -135,7 +144,7 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-r
 body = css + f'''<header class="hd mh" id="hd">
  <div class="in">
   <a class="lg" href="./" aria-label="스피어헤드 컨설팅 홈">{LOGO}SPEARHEAD</a>
-  <a class="btn p" href="#apply">상담 신청</a>
+  <a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">상담 신청</a>
  </div>
 </header>
 <main class="mv">
@@ -147,7 +156,7 @@ body = css + f'''<header class="hd mh" id="hd">
    <p class="h1s">MVP 전 시장조사 일괄 수행</p>
    <p class="sub">조사 설계 · 패널 설문 · 결과 리포트</p>
    <div class="bdg"><span>조사 설계 포함</span><span>패널 비용 포함</span><span>7영업일부터</span></div>
-   <div class="act"><a class="btn p" href="#apply">무료 상담 신청</a><a class="btn o" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 문의</a></div>
+   <div class="act"><a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">무료 상담 신청</a><a class="btn o" href="#apply">신청 방법 보기</a></div>
   </div>
   <div class="cover"><img src="assets/rep/mvp-1.jpg" alt="시장검증 리포트 표지 예시" width="1240" height="1754"></div>
  </div>
@@ -196,27 +205,17 @@ body = css + f'''<header class="hd mh" id="hd">
  <div class="wrap ap">
   <div>
    <h2 class="h2">상담 신청</h2>
-   <p class="side">권장 일정: 발표자료 제출일 3주 전 신청<br>{pdf_link}<a href="{KAKAO}" target="_blank" rel="noopener">카카오톡 1:1 문의</a> · <a href="mailto:{EMAIL_TO}">{EMAIL_TO}</a></p>
   </div>
-  <div>
-   <form class="f" id="f" method="POST" action="{FORM_ACTION}" novalidate>
-    <label>이름<input type="text" name="이름" autocomplete="name" required></label>
-    <label>연락처 (휴대폰)<input type="tel" name="연락처" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></label>
-    <label>아이템 한 줄 소개<input type="text" name="아이템" required></label>
-    <label>희망 구성<select name="희망 구성" id="plan"><option>상담 후 결정</option><option>라이트</option><option>스탠다드</option><option>프리미엄</option></select></label>
-    <label><span>발표 · 마감 일정<em>선택</em></span><input type="text" name="일정" placeholder="예: 2027년 2월 지원사업 발표"></label>
-    <label class="cs"><input type="checkbox" name="개인정보 동의" value="동의" required>개인정보 수집 · 이용 동의 (필수)</label>
-    <details><summary>수집 항목 · 목적 · 보유 기간</summary><p>항목: 이름, 연락처, 아이템 소개, 일정 · 목적: 상담 일정 안내 · 보유: 신청일로부터 1년, 요청 시 즉시 파기 · 동의 거부 시 상담 신청 불가</p></details>
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-    <button class="btn p" type="submit">무료 상담 신청</button>
-    <p class="ok" id="ok" role="status"></p>
-   </form>
+  <div class="apb">
+   <ol class="flow"><li>아이템 한 줄 · 희망 구성 · 발표 일정 전달</li><li>화상 상담</li><li>결제 안내</li><li>착수</li></ol>
+   <div class="act2"><a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 상담</a><a class="em" href="mailto:{EMAIL_TO}">{EMAIL_TO}</a></div>
+   <p class="side">권장 일정: 발표자료 제출일 3주 전 신청{('<br>' + pdf_link.rstrip(' · ')) if PDF_URL else ''}</p>
   </div>
  </div>
 </section>
 <div class="dis"><div class="wrap">선정 · 투자 결과 보장 없음 · 패널 설문은 탐색적 검증 수준 · 사업계획서 대리 작성 없음 · 비밀유지 서약 후 진행</div></div>
 </main>
-<div class="mbar"><a class="btn p" href="#apply">무료 상담 신청</a></div>
+<div class="mbar"><a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">무료 상담 신청</a></div>
 '''
 
 mvjs = '''<dialog class="lb" id="lb" aria-label="결과물 크게 보기">
@@ -239,23 +238,6 @@ mvjs = '''<dialog class="lb" id="lb" aria-label="결과물 크게 보기">
 
  const tg=document.getElementById('tg'),prc=document.getElementById('prc');
  tg.addEventListener('click',()=>{const o=prc.hidden;prc.hidden=!o;tg.setAttribute('aria-expanded',o)});
- const plan=document.getElementById('plan');
- document.querySelectorAll('.pick').forEach(b=>b.addEventListener('click',()=>{plan.value=b.dataset.plan;document.getElementById('apply').scrollIntoView({behavior:'smooth'});setTimeout(()=>plan.focus({preventScroll:true}),500)}));
-
- const f=document.getElementById('f'),ok=document.getElementById('ok');
- const done='<b>신청 접수</b>1영업일 내 연락 → 화상 상담 → 결제 안내 → 착수';
- f.addEventListener('submit',async e=>{
-  e.preventDefault();
-  if(!f.checkValidity()){f.reportValidity();return}
-  const act=f.getAttribute('action');
-  if(!act){ok.innerHTML='<b>온라인 접수 준비 중</b>카카오톡 1:1 문의 또는 이메일로 신청 부탁드립니다.';ok.style.display='block';return}
-  try{
-   const r=await fetch(act,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});
-   if(!r.ok)throw 0;
-   [...f.querySelectorAll('label,details,button')].forEach(el=>el.style.display='none');
-   ok.innerHTML=done;ok.style.display='block';
-  }catch(_){ok.innerHTML='<b>전송 실패</b>카카오톡 1:1 문의 또는 이메일로 신청 부탁드립니다.';ok.style.display='block'}
- });
 }
 </script>
 '''

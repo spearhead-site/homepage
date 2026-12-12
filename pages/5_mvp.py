@@ -16,7 +16,7 @@ CHECK = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><cir
 plans = [
  ('라이트', False, ['100명 · 9문항', '공개자료 시장 규모 · 경쟁사 5개', '응답 분포 · 성공 기준 충족 여부', '요약 리포트 + 슬라이드 3장', '결과 설명 미팅 30분', '약 7영업일', '49만 원']),
  ('스탠다드', False, ['200명 · 19문항', '라이트 전체 + 대체재 비교 · 경쟁 서비스 리뷰 분석', '라이트 전체 + 교차분석 · 가격 민감도(PSM) · 주관식 불만 유형화', '리포트 15p + 슬라이드 5장', '결과 설명 미팅 · 수정 1회', '약 10영업일', '99만 원']),
- ('프리미엄', False, ['300명 · 19문항 · 타깃 조건 지정 + 2차 보정 설문 100명', '스탠다드와 동일', '스탠다드 전체 + 세그먼트별 첫 고객 정의 · 컨셉 A/B 비교', '리포트 20p + 슬라이드 7장', '결과 설명 미팅 · 수정 2회 · 30일 후속 질의', '약 15영업일', '190만 원']),
+ ('프리미엄', False, ['2회 조사: 1차 200명 탐색 → 아이템 보정 → 2차 300명 검증 (각 19문항 · 타깃 조건 지정)', '스탠다드와 동일', '스탠다드 전체 + 1·2차 검증 전후 비교 · 세그먼트별 첫 고객 정의', '리포트 20p + 슬라이드 7장 (검증 전후 비교 장표 포함)', '결과 설명 미팅 · 수정 2회 · 30일 후속 질의', '약 20영업일', '190만 원']),
 ]
 rowlabels = ['설문', '조사', '분석', '결과물', '지원', '기간', '가격 (VAT 포함)']
 plan_html = ''
@@ -186,7 +186,7 @@ body = css + f'''<header class="hd mh" id="hd">
   <div class="steps3">
    <article class="st key"><div class="no">STEP 1{ICON['plan']}</div><h3>조사 설계</h3><p>검증 가설 · 조사 대상 · 문항 · 성공 기준 전부 설계 (1:1 상담)</p></article>
    <span class="ar" aria-hidden="true">→</span>
-   <article class="st"><div class="no">STEP 2{ICON['run']}</div><h3>실행</h3><p>온라인 패널 설문 100~300명 · 공개자료 시장 · 경쟁 정리</p></article>
+   <article class="st"><div class="no">STEP 2{ICON['run']}</div><h3>실행</h3><p>온라인 패널 설문 100~500명 · 공개자료 시장 · 경쟁 정리</p></article>
    <span class="ar" aria-hidden="true">→</span>
    <article class="st"><div class="no">STEP 3{ICON['report']}</div><h3>결과보고</h3><p>리포트 · 발표 슬라이드 · 결과 설명 미팅</p></article>
   </div>

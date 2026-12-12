@@ -29,12 +29,12 @@ for name, rec, vals in plans:
   </article>'''
 
 results = [
- ('mvp-1', '시장검증 리포트', '10~20p'),
- ('mvp-2', '발표용 슬라이드', '3~7장 · 발표자료에 바로 삽입'),
- ('mvp-3', '설문 결과 요약', '문항별 응답 분포 · 교차분석'),
- ('mvp-4', '다음 단계 진단', '추진 · 조건부 보류 · 보류'),
+ (['mvp-1', 'mvp-5'], '시장검증 리포트', '10~20p'),
+ (['mvp-2', 'mvp-6'], '발표용 슬라이드', '3~7장 · 발표자료에 바로 삽입'),
+ (['mvp-3', 'mvp-7'], '설문 결과 요약', '문항별 응답 분포 · 교차분석'),
+ (['mvp-4', 'mvp-8'], '다음 단계 진단', '추진 · 조건부 보류 · 보류'),
 ]
-res_html = ''.join(f'<a class="rs" href="assets/rep/{k}.jpg" data-lb="mvp" data-cap="{t}"><div class="im"><img src="assets/rep/{k}-t.jpg" alt="{t} 예시" loading="lazy"><span class="zoom">크게 보기</span></div><b>{t}</b><span>{s}</span></a>' for k, t, s in results)
+res_html = ''.join('<div class="rs">' + ''.join(f'<a class="im" href="assets/rep/{k}.jpg" data-lb="mvp" data-cap="{t}"><img src="assets/rep/{k}-t.jpg" alt="{t} 예시 {i+1}" loading="lazy"><span class="zoom">크게 보기</span></a>' for i, k in enumerate(ks)) + f'<b>{t}</b><span>{s}</span></div>' for ks, t, s in results)
 
 pdf_link = f'<a href="{PDF_URL}" target="_blank" rel="noopener">상세 안내 PDF</a> · ' if PDF_URL else ''
 
@@ -78,10 +78,11 @@ css = '''<style>
 .mv .sec.ow .note{background:#fff}
 .rsg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
 .rs{display:block;position:relative}
-.rs .im{position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--ln);background:#F0EEEA}
+.rs .im{display:block;position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--ln);background:#F0EEEA}
 .rs .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .rs .zoom{position:absolute;right:10px;bottom:10px;font-size:12.5px;font-weight:600;background:var(--ch);color:#fff;padding:6px 10px;border-radius:4px;opacity:0;transition:opacity .2s}
-.rs:hover .zoom,.rs:focus-visible .zoom{opacity:1}
+.rs .im+.im{margin-top:10px}
+.rs .im:hover .zoom,.rs .im:focus-visible .zoom{opacity:1}
 .rs b{display:block;margin-top:14px;font-size:17px}
 .rs>span{display:block;font-size:14px;color:var(--mg)}
 .exn{margin-top:18px;font-size:13.5px;color:var(--mg)}

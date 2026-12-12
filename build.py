@@ -91,7 +91,8 @@ def page(name, title, desc, cur, body, ow=False, extra_js=''):
 
 SECTIONS = {}
 MVP_URL = 'mvp-check'   # 예비창업자 전용 페이지 주소 (GitHub Pages가 mvp-check.html을 /mvp-check로 제공)
-NS = {'page': page, 'CTA': CTA, 'SECTIONS': SECTIONS, 'head': head, 'FOOT': FOOT, 'LOGO': LOGO, 'BLOG': BLOG, 'YOUTUBE': YOUTUBE, 'OUT': OUT, 'MVP_URL': MVP_URL}
+BIZ_URL = 'business-check'   # 기업 사업성 검증 페이지 주소
+NS = {'page': page, 'CTA': CTA, 'SECTIONS': SECTIONS, 'head': head, 'FOOT': FOOT, 'LOGO': LOGO, 'BLOG': BLOG, 'YOUTUBE': YOUTUBE, 'OUT': OUT, 'MVP_URL': MVP_URL, 'BIZ_URL': BIZ_URL}
 for f in sorted((pathlib.Path(__file__).parent / 'pages').glob('*.py')):
     exec(f.read_text(encoding='utf-8'), NS)
 print('built', sorted(p.name for p in OUT.glob('*.html')))
@@ -102,7 +103,7 @@ print('built', sorted(p.name for p in OUT.glob('*.html')))
 
 # 검색엔진용: robots.txt, sitemap.xml (페이지 추가 시 PAGES에 주소 추가)
 import datetime
-PAGES = [SITE + '/', SITE + '/mvp-check']
+PAGES = [SITE + '/', SITE + '/mvp-check', SITE + '/business-check']
 today = datetime.date.today().isoformat()
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
 (OUT / 'sitemap.xml').write_text(

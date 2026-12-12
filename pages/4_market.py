@@ -1,4 +1,4 @@
-body = '''<style>.mvb{display:flex;flex-direction:column}.mvb .ds{margin-top:22px;padding-top:18px;border-top:1px solid var(--ln);line-height:1.8}.mvb .more{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:4px;background:var(--ch);color:#fff;font-weight:600;font-size:15px}.mvb .more:hover{background:#000}.mvb .ds+.more{margin-top:22px}</style>
+body = '''<style>#market .more{margin-top:28px;display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:4px;background:var(--ch);color:#fff;font-weight:600;font-size:15px}#market .more:hover{background:#000}</style>
 <section class="vh sub band">
  <img src="assets/img/meeting-l.jpg" alt="회의 테이블에서 메모하는 장면">
  <div class="wrap">
@@ -8,39 +8,34 @@ body = '''<style>.mvb{display:flex;flex-direction:column}.mvb .ds{margin-top:22p
 </section>
 
 <section class="sec">
- <div class="wrap">
-  <h2 class="h2">서비스 구성</h2>
-  <div class="cards">
-   <article class="box mvb">
-    <h3>시장조사 패키지</h3>
-    <p class="ds">시장조사 설계 · 시장조사 수행 · 결과 리포트 제공<br>패널 비용 포함</p>
-    <a class="more" href="''' + MVP_URL + '''">자세히 보기</a>
-   </article>
-   <article class="box">
-    <h3>기업 · 사업성 검증</h3>
-    <dl><dt>구성</dt><dd>시장 규모 바텀업 산정, 경쟁사 분석, 고객 설문·인터뷰</dd><dt>결과물</dt><dd>검증 리포트, 발표용 슬라이드</dd></dl>
-   </article>
-  </div>
- </div>
-</section>
-<section class="sec ow">
  <div class="wrap split">
   <div>
-   <h2 class="h2">사업성 검증 리포트</h2>
-   <p class="lead">기업 대상</p>
+   <h2 class="h2">예비창업자 · 시장조사 패키지</h2>
+   <p class="lead">MVP 전 시장조사 일괄 수행 · 패널 비용 포함</p>
    <ul class="ticks">
-    <li>시장 규모<span>TAM·SAM·SOM 바텀업 산정, 출처·연도 표기</span></li>
-    <li>경쟁사 분석<span>가격·기능·채널 기준 비교</span></li>
-    <li>고객 설문·인터뷰<span>설문 설계와 응답 분석, 잠재 고객 1:1 인터뷰</span></li>
-    <li>결과물<span>검증 리포트, 발표용 슬라이드</span></li>
+    <li>시장조사 설계<span>검증 가설 · 조사 대상 · 문항 · 성공 기준</span></li>
+    <li>시장조사 수행<span>온라인 패널 설문 100~500명 · 공개자료 시장 · 경쟁 정리</span></li>
+    <li>결과 리포트 제공<span>리포트 · 발표용 슬라이드 · 결과 설명 미팅</span></li>
    </ul>
+   <a class="more" href="''' + MVP_URL + '''">자세히 보기</a>
   </div>
-  ''' + doc('mk','mk-01','검증 리포트 요약') + '''
+  ''' + doc('mkp', 'mvp-2', '시장조사 패키지 결과 슬라이드') + '''
  </div>
 </section>
 
-<section class="sec">
- <div class="wrap">''' + gal('mk', [('mk-02','고객 설문·인터뷰 분석','응답 분포, 핵심 니즈'),('mk-03','경쟁사 비교','가격·기능·채널'),('rp-mk','결과보고서','시장조사·사업성 검증 수행 결과')]).replace('margin-top:72px','margin-top:0') + '''
+<section class="sec ow">
+ <div class="wrap split">
+  <div>
+   <h2 class="h2">기업 · 사업성 검증</h2>
+   <p class="lead">기업별 시장 진단 보고서</p>
+   <ul class="ticks">
+    <li>바텀업 산정<span>TAM·SAM·SOM 산식 · 출처 · 기준연도 명시</span></li>
+    <li>IR 수치 대조<span>IR · 사업계획서 시장 수치 점검, 재산정 수치와 대조</span></li>
+    <li>경쟁 구도<span>경쟁사 · 대체재 10개 내외 비교</span></li>
+   </ul>
+   <a class="more" href="''' + BIZ_URL + '''">자세히 보기</a>
+  </div>
+  ''' + doc('mk', 'mk-01', '검증 리포트 요약') + '''
  </div>
 </section>
 '''

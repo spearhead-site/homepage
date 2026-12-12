@@ -76,7 +76,7 @@ body = '''<style>
   <div class="pcards">
    <a class="pcard" href="#ir"><img src="assets/img/present.jpg" alt=""><div class="t"><h3>IR 컨설팅</h3><p class="en">IR Consulting</p><p class="s">IR 분석 및 고도화, 피치덱 강화</p><span class="go">자세히 보기</span></div></a>
    <a class="pcard" href="#ax"><img src="assets/img/analysis.jpg" alt=""><div class="t"><h3>AX 컨설팅</h3><p class="en">AI Transformation</p><p class="s">AI 활용 진단, 적용 설계, 조직 재설계</p><span class="go">자세히 보기</span></div></a>
-   <a class="pcard" href="#market"><img src="assets/img/meeting.jpg" alt=""><div class="t"><h3>시장조사·사업성 검증</h3><p class="en">Market Research</p><p class="s">시장 규모, 경쟁사, 고객 설문·인터뷰</p><span class="go">자세히 보기</span></div></a>
+   <a class="pcard" href="#market"><img src="assets/img/meeting.jpg" alt=""><div class="t"><h3>시장조사·사업성 검증</h3><p class="en">Market Research</p><p class="s">시장 규모, 경쟁사, 고객 설문</p><span class="go">자세히 보기</span></div></a>
   </div>
  </div>
 </section>

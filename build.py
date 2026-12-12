@@ -12,7 +12,7 @@ SITE = 'https://spearhead.ai.kr'
 NAV = [("#ir", "IR 컨설팅"), ("#ax", "AX 컨설팅"), ("#market", "시장조사"), ("#team", "수행 이력")]
 
 
-def head(title, desc):
+def head(title, desc, path='/'):
     return f'''<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -23,14 +23,14 @@ def head(title, desc):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="{SITE}/">
+<meta property="og:url" content="{SITE}{path}">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="{SITE}/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="스피어헤드 컨설팅 SPEARHEAD">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="{SITE}/">
+<link rel="canonical" href="{SITE}{path}">
 <meta name="theme-color" content="#2B2B2B">
 <link rel="stylesheet" href="assets/site.css">
 '''
@@ -90,7 +90,8 @@ def page(name, title, desc, cur, body, ow=False, extra_js=''):
 
 
 SECTIONS = {}
-NS = {'page': page, 'CTA': CTA, 'SECTIONS': SECTIONS}
+MVP_URL = 'mvp-check'   # 예비창업자 전용 페이지 주소 (GitHub Pages가 mvp-check.html을 /mvp-check로 제공)
+NS = {'page': page, 'CTA': CTA, 'SECTIONS': SECTIONS, 'head': head, 'FOOT': FOOT, 'LOGO': LOGO, 'BLOG': BLOG, 'YOUTUBE': YOUTUBE, 'OUT': OUT, 'MVP_URL': MVP_URL}
 for f in sorted((pathlib.Path(__file__).parent / 'pages').glob('*.py')):
     exec(f.read_text(encoding='utf-8'), NS)
 print('built', sorted(p.name for p in OUT.glob('*.html')))
@@ -101,7 +102,7 @@ print('built', sorted(p.name for p in OUT.glob('*.html')))
 
 # 검색엔진용: robots.txt, sitemap.xml (페이지 추가 시 PAGES에 주소 추가)
 import datetime
-PAGES = [SITE + '/']
+PAGES = [SITE + '/', SITE + '/mvp-check']
 today = datetime.date.today().isoformat()
 (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
 (OUT / 'sitemap.xml').write_text(

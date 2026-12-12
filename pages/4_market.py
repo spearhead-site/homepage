@@ -12,7 +12,7 @@ body = '''<style>.mvb{display:flex;flex-direction:column}.mvb .ds{margin-top:22p
   <h2 class="h2">서비스 구성</h2>
   <div class="cards">
    <article class="box mvb">
-    <h3>예비창업자 · MVP 전 시장조사</h3>
+    <h3>시장조사 패키지</h3>
     <p class="ds">조사 설계 · 패널 설문 · 결과 리포트 일괄<br>패널 비용 포함 · 7영업일부터</p>
     <a class="more" href="''' + MVP_URL + '''">자세히 보기</a>
    </article>

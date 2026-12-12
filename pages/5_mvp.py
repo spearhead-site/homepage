@@ -203,7 +203,7 @@ body = css + f'''<header class="hd mh" id="hd">
   <div class="prc" id="prc" hidden>
    <p class="inc">전 구성 패널 설문 비용 포함</p>
    <div class="pls">{plan_html}</div>
-   <p class="sm">계약서 · 결과보고서 · 검수확인서 · 세금계산서 발행</p>
+   <p class="sm">계약서 · 결과보고서 · 검수확인서 · 세금계산서 또는 카드 매출전표</p>
   </div>
  </div>
 </section>

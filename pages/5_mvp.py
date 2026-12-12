@@ -14,7 +14,7 @@ ICON = {
 CHECK = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2B2B2B"/><path d="M5.8 10.2l2.8 2.8 5.6-5.8" fill="none" stroke="#fff" stroke-width="1.8"/></svg>'
 
 plans = [
- ('라이트', False, ['100명 · 9문항', '공개자료 시장 규모 · 경쟁사 5개', '응답 분포 · 성공 기준 충족 여부', '요약 리포트 + 슬라이드 3장', '결과 설명 화상 미팅 30분', '약 7영업일', '49만 원']),
+ ('라이트', False, ['100명 · 9문항', '공개자료 시장 규모 · 경쟁사 5개', '응답 분포 · 성공 기준 충족 여부', '요약 리포트 + 슬라이드 3장', '결과 설명 미팅 30분', '약 7영업일', '49만 원']),
  ('스탠다드', True, ['200명 · 19문항', '라이트 전체 + 대체재 비교 · 경쟁 서비스 리뷰 분석', '라이트 전체 + 교차분석 · 가격 민감도(PSM) · 주관식 불만 유형화', '리포트 15p + 슬라이드 5장', '결과 설명 미팅 · 수정 1회', '약 10영업일', '99만 원']),
  ('프리미엄', False, ['300명 · 19문항 · 타깃 조건 지정 + 2차 보정 설문 100명', '스탠다드와 동일', '스탠다드 전체 + 세그먼트별 첫 고객 정의 · 컨셉 A/B 비교', '리포트 20p + 슬라이드 7장', '결과 설명 미팅 · 수정 2회 · 30일 후속 질의', '약 15영업일', '190만 원']),
 ]
@@ -58,9 +58,14 @@ css = '''<style>
 .cover{justify-self:center;width:min(100%,380px);box-shadow:0 40px 70px -28px rgba(43,43,43,.45),0 0 0 1px rgba(43,43,43,.06);border-radius:4px;overflow:hidden}
 .cover img{display:block;width:100%;height:auto}
 .mv .sec{padding:clamp(72px,8vw,104px) 0}
-.chk{margin-top:32px;display:grid;gap:12px;max-width:640px}
-.chk li{display:flex;align-items:center;gap:14px;font-size:18px;padding:18px 22px;background:#fff;border:1px solid var(--ln);border-radius:8px}
-.chk svg{flex:none}
+.chk{margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.chk>li{display:flex;align-items:flex-start;gap:14px;padding:24px 22px;background:#fff;border:1px solid var(--ln);border-radius:8px}
+.chk svg{flex:none;margin-top:3px}
+.chk h3{font-size:18.5px;font-weight:700;line-height:1.4}
+.chk ul{margin-top:10px;display:grid;gap:6px}
+.chk ul li{position:relative;padding-left:12px;font-size:15px;line-height:1.55;color:#4A4A4A}
+.chk ul li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;border-radius:50%;background:#9A958E}
+@media(max-width:900px){.chk{grid-template-columns:minmax(0,1fr)}}
 .steps3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch;margin-top:40px}
 .st{border:1px solid var(--ln);border-radius:10px;padding:28px 26px 30px;background:#fff}
 .st .no{display:flex;justify-content:space-between;align-items:center;color:var(--mg);font-size:14px;font-weight:600;letter-spacing:.04em}
@@ -109,6 +114,7 @@ css = '''<style>
 .flow li::before{content:"0" counter(f);display:block;font-size:12.5px;color:var(--rd);font-weight:700;margin-bottom:6px;letter-spacing:.04em}
 @media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr)}.flow li{display:flex;gap:12px;align-items:baseline;padding:12px 14px}.flow li::before{margin:0}}
 .act2{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
+.act2 .lb2{font-size:14.5px;color:var(--mg)}
 .act2 .em{font-size:15.5px;text-decoration:underline;text-underline-offset:4px}
 .apb .side{margin-top:20px;font-size:14.5px;color:var(--mg)}
 form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:clamp(24px,3vw,36px)}
@@ -125,7 +131,8 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-r
 .ok{display:none;padding:22px;border-radius:8px;background:var(--ow);font-size:16px}
 .ok b{display:block;font-size:18px;margin-bottom:6px}
 .dis{border-top:1px solid var(--ln);padding:22px 0;font-size:13px;color:var(--mg);background:#fff}
-.mbar{display:none}
+.kk{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;gap:8px;height:52px;padding:0 20px 0 16px;border-radius:26px;background:#FEE500;color:#191919;font-size:15px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.kk:hover{background:#F5DC00}
 @media(max-width:900px){
  .mv-hero .wrap,.ap{grid-template-columns:minmax(0,1fr)}
  .cover{width:min(64%,280px)}
@@ -135,9 +142,7 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--ln);border-r
  .rsg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-right:calc(-1 * clamp(20px,5vw,56px));padding-right:clamp(20px,5vw,56px);padding-bottom:6px}
  .rs{flex:0 0 68%;scroll-snap-align:start}
  .mh .btn{display:none}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--ln)}
- .mbar .btn{width:100%}
- body{padding-bottom:72px}
+ .kk{right:16px;bottom:16px;height:48px;padding:0 16px 0 13px;font-size:14px}
 }
 </style>'''
 
@@ -166,9 +171,9 @@ body = css + f'''<header class="hd mh" id="hd">
  <div class="wrap">
   <h2 class="h2">이런 분께</h2>
   <ul class="chk">
-   <li>{CHECK}조사 대상 · 문항 구성 미정</li>
-   <li>{CHECK}얼마 받아야 할지 감이 없음</li>
-   <li>{CHECK}지원사업 발표에 고객 검증 근거 필요</li>
+   <li>{CHECK}<div><h3>아이템 수요 미확인</h3><ul><li>실제로 필요로 하는 사람이 있는지 응답으로 확인</li><li>사전에 정한 성공 기준 충족 여부 판단</li></ul></div></li>
+   <li>{CHECK}<div><h3>판매 가격 근거 없음</h3><ul><li>지불 의향과 적정 가격대 확인</li><li>감이 아닌 응답 데이터로 가격 결정</li></ul></div></li>
+   <li>{CHECK}<div><h3>첫 고객 · MVP 범위 미정</h3><ul><li>가장 먼저 살 고객층 특정</li><li>꼭 필요한 기능과 없어도 되는 기능 구분</li></ul></div></li>
   </ul>
  </div>
 </section>
@@ -177,7 +182,7 @@ body = css + f'''<header class="hd mh" id="hd">
  <div class="wrap">
   <h2 class="h2">진행 3단계</h2>
   <div class="steps3">
-   <article class="st key"><div class="no">STEP 1{ICON['plan']}</div><h3>조사 설계</h3><p>검증 가설 · 조사 대상 · 문항 · 성공 기준 전부 설계 (1:1 화상 상담)</p></article>
+   <article class="st key"><div class="no">STEP 1{ICON['plan']}</div><h3>조사 설계</h3><p>검증 가설 · 조사 대상 · 문항 · 성공 기준 전부 설계 (1:1 상담)</p></article>
    <span class="ar" aria-hidden="true">→</span>
    <article class="st"><div class="no">STEP 2{ICON['run']}</div><h3>실행</h3><p>온라인 패널 설문 100~300명 · 공개자료 시장 · 경쟁 정리</p></article>
    <span class="ar" aria-hidden="true">→</span>
@@ -196,7 +201,7 @@ body = css + f'''<header class="hd mh" id="hd">
   <div class="prc" id="prc" hidden>
    <p class="inc">전 구성 패널 설문 비용 포함</p>
    <div class="pls">{plan_html}</div>
-   <p class="sm">지원금 정산 서류: 과업 명시 계약서 · 결과보고서 · 검수확인서 · 사업자등록증<br>지원금 사용 가능 여부: 해당 사업 집행기준 · 주관기관 확인</p>
+   <p class="sm">계약서 · 결과보고서 · 검수확인서 · 세금계산서 발행</p>
   </div>
  </div>
 </section>
@@ -207,15 +212,15 @@ body = css + f'''<header class="hd mh" id="hd">
    <h2 class="h2">상담 신청</h2>
   </div>
   <div class="apb">
-   <ol class="flow"><li>아이템 한 줄 · 희망 구성 · 발표 일정 전달</li><li>화상 상담</li><li>결제 안내</li><li>착수</li></ol>
-   <div class="act2"><a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 상담</a><a class="em" href="mailto:{EMAIL_TO}">{EMAIL_TO}</a></div>
-   <p class="side">권장 일정: 발표자료 제출일 3주 전 신청{('<br>' + pdf_link.rstrip(' · ')) if PDF_URL else ''}</p>
+   <ol class="flow"><li>아이템 한 줄 · 희망 구성 · 희망 일정 전달</li><li>상담</li><li>결제 안내</li><li>착수</li></ol>
+   <div class="act2"><span class="lb2">이메일</span><a class="em" href="mailto:{EMAIL_TO}">{EMAIL_TO}</a></div>
+   <p class="side">권장 일정: 결과 필요일 3주 전 신청{('<br>' + pdf_link.rstrip(' · ')) if PDF_URL else ''}</p>
   </div>
  </div>
 </section>
 <div class="dis"><div class="wrap">선정 · 투자 결과 보장 없음 · 패널 설문은 탐색적 검증 수준 · 사업계획서 대리 작성 없음 · 비밀유지 서약 후 진행</div></div>
 </main>
-<div class="mbar"><a class="btn p" href="{KAKAO}" target="_blank" rel="noopener">무료 상담 신청</a></div>
+<a class="kk" href="{KAKAO}" target="_blank" rel="noopener" aria-label="카카오톡 1:1 채팅 문의"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z" fill="#191919"/></svg>카카오톡 문의</a>
 '''
 
 mvjs = '''<dialog class="lb" id="lb" aria-label="결과물 크게 보기">
